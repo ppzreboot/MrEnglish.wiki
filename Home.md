@@ -1,0 +1,19 @@
+# Features
++ 单词
+    + 查单词 (llm, dictionary api)
+    + 导入单词 *
+    + 导出单词
+    + tag
+        + sys tag & user tag
++ 短文
+    + 生成短文，包含特定的单词 (llm)
+    + 短文编辑
+    + 生成短文朗读 (提供多种人声)
+    + 人声管理 *
++ 用户额度
+    + 24 小时内，2 篇短文
+    + 查单词不能依赖 llm
++ system *
+    + user perference (local cache)
+        + 上次使用的人声
+        + 优先的 lookup api
