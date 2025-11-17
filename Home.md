@@ -1,6 +1,7 @@
 # TODO
 + environment variable
 + free dictionary api (发音、例句等）
++ 融合多种接口的 lookup
 
 # Features
 
