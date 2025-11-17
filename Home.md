@@ -4,8 +4,8 @@
     + 查单词 (llm, dictionary api)
     + \* 导入单词
     + 导出单词
-    + tag
-        + sys tag & user tag
+    + ~~tag~~
+        + ~~sys tag & user tag~~
 + 短文学习
     + 翻译
     + 选中单词，并添加到单词本
