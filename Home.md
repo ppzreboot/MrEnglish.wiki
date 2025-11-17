@@ -1,3 +1,7 @@
+# TODO
++ environment variable
++ free dictionary api (发音、例句等）
+
 # Features
 
 + 单词
