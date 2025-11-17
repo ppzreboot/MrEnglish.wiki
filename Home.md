@@ -9,6 +9,7 @@
     + 查单词 (llm, dictionary api)
     + \* 导入单词
     + 导出单词
+    + 保存 llm 查询的单词
     + ~~tag~~
         + ~~sys tag & user tag~~
 + 短文学习
