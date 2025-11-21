@@ -32,7 +32,7 @@
 # Solutions
 ##### 单词释义来源
 + ecdict (英汉)
-+ merriam-webster (英英, audio)
++ (根据 ecdict 的 lemma 查）merriam-webster (英英, audio) (cache to mongo: 英英、音标、audio)
 
 ##### 音频文件存储（单词读音，句子读音）
 + 直接存在磁盘里，走 cdn -> 被缓存
