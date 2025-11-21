@@ -28,3 +28,11 @@
     + user perference (local cache)
         + 上次使用的人声
         + 优先的 lookup api
+
+# Solutions
+##### 单词释义来源
++ ecdict (英汉)
++ merriam-webster (英英, audio)
+
+##### 音频文件存储（单词读音，句子读音）
++ 直接存在磁盘里，走 cdn -> 被缓存
