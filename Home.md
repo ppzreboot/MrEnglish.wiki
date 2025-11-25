@@ -36,3 +36,6 @@
 
 ##### 音频文件存储（单词读音，句子读音）
 + 直接存在磁盘里，走 cdn -> 被缓存
+
+##### 语音合成
+[浏览器内置](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API)
