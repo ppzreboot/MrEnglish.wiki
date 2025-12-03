@@ -4,6 +4,7 @@
 + 融合多种接口的 lookup
 + 分开 lookup 与 add word，把 add word 功能放前端
 + 用户拒绝 github 授权登录
++ logout in setting page
 
 # Features
 
