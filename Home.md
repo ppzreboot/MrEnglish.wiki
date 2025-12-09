@@ -13,6 +13,7 @@
 
 ##### 再下
 + AI 释义（例句等）
++ Login with email
 
 # Features
 
