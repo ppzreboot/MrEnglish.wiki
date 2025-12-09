@@ -12,7 +12,7 @@
 + 管理短文（删改查）
 
 ##### 再下
-+ AI 释义（例句等）
++ AI 释义（重点：词根词缀、联想记忆、inflection、derivation、componding、例句等）
 + Login with email
 
 # Features
