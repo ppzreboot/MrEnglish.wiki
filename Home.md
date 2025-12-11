@@ -15,6 +15,7 @@
 + AI 释义（重点：词根词缀、联想记忆、inflection、derivation、componding、例句等）
 + Login with email
 + 生成短文时，允许用户自定义（至少一部分）题词
++ 诵读
 
 # Features
 
