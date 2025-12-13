@@ -16,6 +16,7 @@
 + Login with email
 + 生成短文时，允许用户自定义（至少一部分）题词
 + 诵读
++ 杂项放在 setting 页面里（比如 github 仓库地址）
 
 # Features
 
