@@ -2,6 +2,7 @@
 + 用户拒绝 github 授权登录
 + 解除单点登录
 + [wordsapi](https://www.wordsapi.com/)
++ sm-2 记单词
 
 ##### 下个版本
 + 单词本（单词管理）
