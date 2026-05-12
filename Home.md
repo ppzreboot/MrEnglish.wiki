@@ -5,6 +5,7 @@
 # TODO
 + 用户拒绝 github 授权登录
 + 解除单点登录
++ 单词抄写、默写
 + [wordsapi](https://www.wordsapi.com/)
 + sm-2 记单词
 
